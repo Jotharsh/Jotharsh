@@ -23,7 +23,7 @@
 
 <img src="./assets/divider.svg" width="100%" />
 
-### Projects
+<img src="./assets/sec-projects.svg" alt="Projects" width="100%" />
 
 <div align="center">
 
@@ -57,7 +57,7 @@
 
 <img src="./assets/divider.svg" width="100%" />
 
-### Stack
+<img src="./assets/sec-stack.svg" alt="Stack" width="100%" />
 
 <div align="center">
 
@@ -67,7 +67,7 @@
 
 <img src="./assets/divider.svg" width="100%" />
 
-### Telemetry
+<img src="./assets/sec-telemetry.svg" alt="Telemetry" width="100%" />
 
 <div align="center">
 
@@ -86,7 +86,7 @@
 
 <img src="./assets/divider.svg" width="100%" />
 
-### Contribution Graph
+<img src="./assets/sec-contrib.svg" alt="Contribution Graph" width="100%" />
 
 <div align="center">
 
