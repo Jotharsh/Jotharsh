@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Snake & Telemetry
 
 on:
   schedule:
@@ -12,12 +12,21 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - name: Generate snake SVG
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#a78bfa&color_dots=#161326,#2e1065,#5b21b6,#7c3aed,#c4b5fd
+
+      - name: Generate dark-purple telemetry SVGs
+        run: python3 .github/scripts/gen_telemetry.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_ACTOR: ${{ github.repository_owner }}
+          OUT_DIR: dist
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
