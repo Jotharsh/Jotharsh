@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 116" width="100%" height="116">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0b1d" />
+      <stop offset="100%" stop-color="#17112b" />
+    </linearGradient>
+    <linearGradient id="top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+  </defs>
+  <style>
+    .name { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #f5f3ff; }
+    .tag { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; font-weight: 600; fill: #c4b5fd; }
+    .desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #b8add9; }
+    .dot { animation: pulse 2.6s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+  </style>
+  <rect width="440" height="116" rx="10" fill="url(#bg)" stroke="#3b2566" stroke-width="1" />
+  <rect x="16" y="0" width="90" height="2.5" rx="1.25" fill="url(#top)" />
+  <circle class="dot" cx="24" cy="30" r="4" fill="#f97316" />
+  <text x="36" y="35" class="name">LumaBar</text>
+  <rect x="292" y="18" width="132" height="22" rx="6" fill="#21163d" stroke="#4c1d95" stroke-width="0.8" />
+  <text x="358" y="33" text-anchor="middle" class="tag">Swift · LAN</text>
+  <text x="20" y="66" class="desc">Local Mac menu bar controller for WiZ,</text>
+  <text x="20" y="86" class="desc">Tuya, Yeelight, LIFX, Hue &amp; Home Assistant.</text>
+</svg>

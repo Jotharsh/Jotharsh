@@ -23,16 +23,37 @@
 
 <img src="./assets/divider.svg" width="100%" />
 
-### Selected Builds
+### Projects
 
-| Project | Stack | Description | Link |
-| :--- | :--- | :--- | :--- |
-| **Versdock** | `Rust` `Tauri 2.0` `Swift` | Floating synced lyrics HUD for macOS & Windows with LRCLIB & aura | [Repo](https://github.com/Jotharsh/versdock) |
-| **Tether** | `Swift` `SwiftUI` `AppKit` | Save & restore multi-display macOS window layouts as rooms in one click | [Repo](https://github.com/Jotharsh/Tether) |
-| **LumaBar** | `Swift` `SwiftUI` `LAN` | Local macOS menu bar controller for WiZ, Tuya, Yeelight, LIFX, Hue & HA | [Repo](https://github.com/Jotharsh/LumaBar) |
-| **Brink** | `Swift` `CoreAudio` | Screen-edge ambient lighting reacting to music, calls & notifications | [Repo](https://github.com/Jotharsh/Brink) |
-| **Hushwords** | `JavaScript` `WebRTC` | Peer-to-peer team word game with zero-server room codes | [Live](https://jotharsh.github.io/Hushwords/) |
-| **SiteSnap** | `PWA` `IndexedDB` `jsPDF` | Offline-first field inspection & instant PDF report generator | [Live](https://jotharsh.github.io/SiteSnap/) |
+<div align="center">
+
+<a href="https://github.com/Jotharsh/versdock"><img src="./assets/cards/versdock.svg" width="48%" alt="versdock" /></a>
+<a href="https://github.com/Jotharsh/Tether"><img src="./assets/cards/Tether.svg" width="48%" alt="Tether" /></a>
+
+<a href="https://github.com/Jotharsh/LumaBar"><img src="./assets/cards/LumaBar.svg" width="48%" alt="LumaBar" /></a>
+<a href="https://github.com/Jotharsh/Aurelia"><img src="./assets/cards/Aurelia.svg" width="48%" alt="Aurelia" /></a>
+
+<a href="https://github.com/Jotharsh/Brink"><img src="./assets/cards/Brink.svg" width="48%" alt="Brink" /></a>
+<a href="https://github.com/Jotharsh/ArchLens"><img src="./assets/cards/ArchLens.svg" width="48%" alt="ArchLens" /></a>
+
+<a href="https://github.com/Jotharsh/glassreel"><img src="./assets/cards/glassreel.svg" width="48%" alt="glassreel" /></a>
+<a href="https://github.com/Jotharsh/lensback"><img src="./assets/cards/lensback.svg" width="48%" alt="lensback" /></a>
+
+<a href="https://github.com/Jotharsh/snapferry"><img src="./assets/cards/snapferry.svg" width="48%" alt="snapferry" /></a>
+<a href="https://github.com/Jotharsh/Hushwords"><img src="./assets/cards/Hushwords.svg" width="48%" alt="Hushwords" /></a>
+
+<a href="https://github.com/Jotharsh/Jukeroom"><img src="./assets/cards/Jukeroom.svg" width="48%" alt="Jukeroom" /></a>
+<a href="https://github.com/Jotharsh/Tapeshot"><img src="./assets/cards/Tapeshot.svg" width="48%" alt="Tapeshot" /></a>
+
+<a href="https://github.com/Jotharsh/SiteSnap"><img src="./assets/cards/SiteSnap.svg" width="48%" alt="SiteSnap" /></a>
+<a href="https://github.com/Jotharsh/Joinbar"><img src="./assets/cards/Joinbar.svg" width="48%" alt="Joinbar" /></a>
+
+<a href="https://github.com/Jotharsh/dailytech-site"><img src="./assets/cards/dailytech-site.svg" width="48%" alt="dailytech-site" /></a>
+<a href="https://github.com/Jotharsh/portfolio"><img src="./assets/cards/portfolio.svg" width="48%" alt="portfolio" /></a>
+
+<a href="https://github.com/Jotharsh/langify"><img src="./assets/cards/langify.svg" width="48%" alt="langify" /></a>
+
+</div>
 
 <img src="./assets/divider.svg" width="100%" />
 
