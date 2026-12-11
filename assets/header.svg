@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="100%" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0b1a" />
+      <stop offset="55%" stop-color="#221048" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#4c1d95" stop-opacity="0.32" />
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4c1d95" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.22" />
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#a78bfa" fill-opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 46px;
+      font-weight: 700;
+      fill: #f5f3ff;
+      letter-spacing: -0.5px;
+    }
+    .sub {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 16px;
+      font-weight: 500;
+      fill: #c4b5fd;
+      letter-spacing: 0.4px;
+    }
+    .w1 {
+      animation: drift 10s ease-in-out infinite alternate;
+    }
+    .w2 {
+      animation: drift 14s ease-in-out infinite alternate-reverse;
+    }
+    @keyframes drift {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-40px); }
+    }
+  </style>
+
+  <rect width="1200" height="200" rx="12" fill="url(#bg)" />
+  <rect width="1200" height="200" rx="12" fill="url(#grid)" />
+
+  <g class="w1">
+    <path d="M-40,145 C220,105 420,185 680,140 C940,95 1080,170 1260,130 L1260,210 L-40,210 Z" fill="url(#wave1)" />
+  </g>
+  <g class="w2">
+    <path d="M-40,162 C260,190 480,120 760,160 C1000,192 1120,135 1260,155 L1260,210 L-40,210 Z" fill="url(#wave2)" />
+  </g>
+
+  <text x="600" y="92" text-anchor="middle" class="title">Jotharsh D</text>
+  <text x="600" y="128" text-anchor="middle" class="sub">IoT, Systems &amp; Full-Stack Developer</text>
+</svg>
