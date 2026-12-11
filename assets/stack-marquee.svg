@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 64" width="100%" height="64">
+  <defs>
+    <pattern id="led" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.7" fill="#a78bfa" fill-opacity="0.10" />
+    </pattern>
+    <linearGradient id="fadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d0b1a" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0d0b1a" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d0b1a" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0d0b1a" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .lbl {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      fill: #ede9fe;
+      letter-spacing: 0.6px;
+    }
+    .track {
+      animation: train 24s linear infinite;
+    }
+    @keyframes train {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1920px); }
+    }
+  </style>
+
+  <rect width="960" height="64" rx="10" fill="#0d0b1a" stroke="#2e1065" stroke-width="1" />
+  <rect width="960" height="64" rx="10" fill="url(#led)" />
+
+  <g class="track">
+    <g transform="translate(8, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#f97316" /><text x="28" y="22" class="lbl">SWIFT</text></g>
+    <g transform="translate(136, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#fb923c" /><text x="28" y="22" class="lbl">RUST</text></g>
+    <g transform="translate(264, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#a78bfa" /><text x="28" y="22" class="lbl">PYTHON</text></g>
+    <g transform="translate(392, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#818cf8" /><text x="28" y="22" class="lbl">C / C++</text></g>
+    <g transform="translate(520, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#60a5fa" /><text x="28" y="22" class="lbl">TYPESCRIPT</text></g>
+    <g transform="translate(648, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#c084fc" /><text x="28" y="22" class="lbl">SWIFTUI</text></g>
+    <g transform="translate(776, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#e879f9" /><text x="28" y="22" class="lbl">TAURI 2.0</text></g>
+    <g transform="translate(904, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#38bdf8" /><text x="28" y="22" class="lbl">ELECTRON</text></g>
+    <g transform="translate(1032, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#34d399" /><text x="28" y="22" class="lbl">WEBRTC</text></g>
+    <g transform="translate(1160, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#67e8f9" /><text x="28" y="22" class="lbl">REACT</text></g>
+    <g transform="translate(1288, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#f472b6" /><text x="28" y="22" class="lbl">ESP32</text></g>
+    <g transform="translate(1416, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#a78bfa" /><text x="28" y="22" class="lbl">MQTT</text></g>
+    <g transform="translate(1544, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#fbbf24" /><text x="28" y="22" class="lbl">AWS IOT</text></g>
+    <g transform="translate(1672, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#4ade80" /><text x="28" y="22" class="lbl">OPENCV</text></g>
+    <g transform="translate(1800, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#c4b5fd" /><text x="28" y="22" class="lbl">LINUX</text></g>
+    <g transform="translate(1928, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#f97316" /><text x="28" y="22" class="lbl">SWIFT</text></g>
+    <g transform="translate(2056, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#fb923c" /><text x="28" y="22" class="lbl">RUST</text></g>
+    <g transform="translate(2184, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#a78bfa" /><text x="28" y="22" class="lbl">PYTHON</text></g>
+    <g transform="translate(2312, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#818cf8" /><text x="28" y="22" class="lbl">C / C++</text></g>
+    <g transform="translate(2440, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#60a5fa" /><text x="28" y="22" class="lbl">TYPESCRIPT</text></g>
+    <g transform="translate(2568, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#c084fc" /><text x="28" y="22" class="lbl">SWIFTUI</text></g>
+    <g transform="translate(2696, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#e879f9" /><text x="28" y="22" class="lbl">TAURI 2.0</text></g>
+    <g transform="translate(2824, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#38bdf8" /><text x="28" y="22" class="lbl">ELECTRON</text></g>
+    <g transform="translate(2952, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#34d399" /><text x="28" y="22" class="lbl">WEBRTC</text></g>
+    <g transform="translate(3080, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#67e8f9" /><text x="28" y="22" class="lbl">REACT</text></g>
+    <g transform="translate(3208, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#f472b6" /><text x="28" y="22" class="lbl">ESP32</text></g>
+    <g transform="translate(3336, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#a78bfa" /><text x="28" y="22" class="lbl">MQTT</text></g>
+    <g transform="translate(3464, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#fbbf24" /><text x="28" y="22" class="lbl">AWS IOT</text></g>
+    <g transform="translate(3592, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#4ade80" /><text x="28" y="22" class="lbl">OPENCV</text></g>
+    <g transform="translate(3720, 14)"><rect width="114" height="36" rx="8" fill="#151029" stroke="#3b2566" stroke-width="1" /><circle cx="16" cy="18" r="3.5" fill="#c4b5fd" /><text x="28" y="22" class="lbl">LINUX</text></g>
+  </g>
+
+  <rect x="1" y="1" width="64" height="62" rx="9" fill="url(#fadeL)" />
+  <rect x="895" y="1" width="64" height="62" rx="9" fill="url(#fadeR)" />
+</svg>

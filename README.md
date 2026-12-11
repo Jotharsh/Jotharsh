@@ -40,7 +40,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=swift,rust,py,cpp,ts,js,tauri,electron,react,vite,linux,arduino,aws,gcp,githubactions&theme=dark" alt="Tech Stack" />
+<img src="./assets/stack-marquee.svg" alt="Tech Stack LED Marquee" width="100%" />
 
 </div>
 
