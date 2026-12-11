@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="100%" height="250">
+  <defs>
+    <linearGradient id="tbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0b1a" />
+      <stop offset="100%" stop-color="#151029" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13.5px;
+    }
+    .bar-txt { fill: #7c6f9c; font-size: 12px; }
+    .cmd { fill: #f5f3ff; font-weight: 600; }
+    .key { fill: #a78bfa; font-weight: 600; }
+    .val { fill: #e9d5ff; }
+    .dim { fill: #6d5f8d; }
+    .prompt { fill: #c084fc; font-weight: 700; }
+    .cursor {
+      fill: #c084fc;
+      animation: blink 1.1s step-end infinite;
+    }
+    .l1 { opacity: 0; animation: fadeIn 0.35s ease forwards 0.1s; }
+    .l2 { opacity: 0; animation: fadeIn 0.35s ease forwards 0.25s; }
+    .l3 { opacity: 0; animation: fadeIn 0.35s ease forwards 0.4s; }
+    .l4 { opacity: 0; animation: fadeIn 0.35s ease forwards 0.55s; }
+    .l5 { opacity: 0; animation: fadeIn 0.35s ease forwards 0.7s; }
+    .l6 { opacity: 0; animation: fadeIn 0.35s ease forwards 0.85s; }
+    .l7 { opacity: 0; animation: fadeIn 0.35s ease forwards 1.0s; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(3px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <rect width="880" height="250" rx="12" fill="url(#tbg)" stroke="#3b2566" stroke-width="1" />
+  <path d="M0,12 Q0,0 12,0 L868,0 Q880,0 880,12 L880,36 L0,36 Z" fill="#17122b" />
+  <line x1="0" y1="36" x2="880" y2="36" stroke="#2d1f4d" stroke-width="1" />
+
+  <circle cx="22" cy="18" r="5.5" fill="#7c3aed" fill-opacity="0.7" />
+  <circle cx="40" cy="18" r="5.5" fill="#a78bfa" fill-opacity="0.7" />
+  <circle cx="58" cy="18" r="5.5" fill="#c4b5fd" fill-opacity="0.7" />
+  <text x="440" y="22" text-anchor="middle" class="mono bar-txt">jotharsh@macbook — zsh</text>
+
+  <g class="l1">
+    <text x="26" y="66" class="mono"><tspan class="prompt">❯</tspan> <tspan class="cmd">neofetch --user Jotharsh</tspan></text>
+  </g>
+  <g class="l2">
+    <text x="26" y="94" class="mono"><tspan class="key">os      </tspan><tspan class="dim">:: </tspan><tspan class="val">macOS / Embedded Linux</tspan></text>
+  </g>
+  <g class="l3">
+    <text x="26" y="118" class="mono"><tspan class="key">degree  </tspan><tspan class="dim">:: </tspan><tspan class="val">B.Tech CSE (IoT) · CHRIST University '27</tspan></text>
+  </g>
+  <g class="l4">
+    <text x="26" y="142" class="mono"><tspan class="key">stack   </tspan><tspan class="dim">:: </tspan><tspan class="val">Swift · Rust · Python · C/C++ · TypeScript</tspan></text>
+  </g>
+  <g class="l5">
+    <text x="26" y="166" class="mono"><tspan class="key">desktop </tspan><tspan class="dim">:: </tspan><tspan class="val">SwiftUI · Tauri 2.0 · Electron · WebRTC · PWA</tspan></text>
+  </g>
+  <g class="l6">
+    <text x="26" y="190" class="mono"><tspan class="key">iot     </tspan><tspan class="dim">:: </tspan><tspan class="val">ESP32 · ESP8266 · MQTT · CoAP · Node-RED · AWS IoT</tspan></text>
+  </g>
+  <g class="l7">
+    <text x="26" y="214" class="mono"><tspan class="key">ethos   </tspan><tspan class="dim">:: </tspan><tspan class="val">Local-first. Zero server. Ship daily.</tspan></text>
+    <text x="26" y="236" class="mono"><tspan class="prompt">❯</tspan></text>
+    <rect x="42" y="224" width="8" height="14" rx="1" class="cursor" />
+  </g>
+</svg>

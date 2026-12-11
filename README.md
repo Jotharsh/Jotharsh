@@ -15,18 +15,13 @@
 
 </div>
 
-```yaml
-$ neofetch --user Jotharsh
-----------------------------------------
-os       : macOS / Embedded Linux
-degree   : B.Tech CSE (IoT) · CHRIST University '27
-stack    : Swift · Rust · Python · C/C++ · TypeScript
-desktop  : SwiftUI · Tauri 2.0 · Electron · WebRTC · PWA
-iot      : ESP32 · ESP8266 · MQTT · CoAP · Node-RED · AWS IoT
-ethos    : Local-first. Zero server. Ship daily.
-```
+<div align="center">
 
----
+<img src="./assets/terminal.svg" alt="Terminal Neofetch" width="92%" />
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" />
 
 ### Selected Builds
 
@@ -39,7 +34,7 @@ ethos    : Local-first. Zero server. Ship daily.
 | **Hushwords** | `JavaScript` `WebRTC` | Peer-to-peer team word game with zero-server room codes | [Live](https://jotharsh.github.io/Hushwords/) |
 | **SiteSnap** | `PWA` `IndexedDB` `jsPDF` | Offline-first field inspection & instant PDF report generator | [Live](https://jotharsh.github.io/SiteSnap/) |
 
----
+<img src="./assets/divider.svg" width="100%" />
 
 ### Stack
 
@@ -49,7 +44,7 @@ ethos    : Local-first. Zero server. Ship daily.
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
 ### Telemetry
 
@@ -68,7 +63,7 @@ ethos    : Local-first. Zero server. Ship daily.
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
 ### Contribution Graph
 

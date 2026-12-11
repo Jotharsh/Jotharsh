@@ -1,10 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="100%" height="90">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 95" width="100%" height="95">
   <defs>
-    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="fbg1" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#4c1d95" stop-opacity="0.45" />
       <stop offset="50%" stop-color="#221048" stop-opacity="0.7" />
       <stop offset="100%" stop-color="#0d0b1a" stop-opacity="0.9" />
     </linearGradient>
+    <linearGradient id="fbg2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#4c1d95" stop-opacity="0.3" />
+    </linearGradient>
   </defs>
-  <path d="M0,38 C280,78 540,6 840,42 C1020,64 1120,24 1200,34 L1200,90 L0,90 Z" fill="url(#fbg)" />
+  <style>
+    .fw1 { animation: fdrift 10s ease-in-out infinite alternate; }
+    .fw2 { animation: fdrift 14s ease-in-out infinite alternate-reverse; }
+    @keyframes fdrift {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-35px); }
+    }
+  </style>
+  <g class="fw1">
+    <path d="M-40,42 C280,82 540,10 840,46 C1020,68 1120,28 1260,38 L1260,100 L-40,100 Z" fill="url(#fbg1)" />
+  </g>
+  <g class="fw2">
+    <path d="M-40,56 C240,22 520,86 820,42 C1040,14 1140,64 1260,48 L1260,100 L-40,100 Z" fill="url(#fbg2)" />
+  </g>
 </svg>
