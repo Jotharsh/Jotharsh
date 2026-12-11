@@ -55,12 +55,16 @@ ethos    : Local-first. Zero server. Ship daily.
 
 <div align="center">
 
-<img height="162" src="https://github-readme-stats.vercel.app/api?username=Jotharsh&show_icons=true&hide_border=true&bg_color=0d0b1a&title_color=a78bfa&icon_color=c084fc&text_color=e9d5ff" alt="GitHub Stats" />
-<img height="162" src="https://github-readme-streak-stats.herokuapp.com/?user=Jotharsh&hide_border=true&background=0d0b1a&ring=a78bfa&fire=c084fc&currStreakNum=f5f3ff&sideNums=c4b5fd&currStreakLabel=a78bfa&sideLabels=c4b5fd&dates=7c3aed" alt="GitHub Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jotharsh&theme=aura_dark" alt="Profile Details" />
 
 <br />
 
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jotharsh&layout=compact&langs_count=8&hide_border=true&bg_color=0d0b1a&title_color=a78bfa&text_color=e9d5ff" alt="Top Languages" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jotharsh&theme=aura_dark" alt="GitHub Stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jotharsh&theme=aura_dark" alt="Repos per Language" />
+
+<br />
+
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Jotharsh&hide_border=true&background=15141b&ring=a277ff&fire=c084fc&currStreakNum=edecee&sideNums=c4b5fd&currStreakLabel=a277ff&sideLabels=c4b5fd&dates=7c3aed" alt="GitHub Streak" />
 
 </div>
 
