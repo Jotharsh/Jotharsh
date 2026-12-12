@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="100%" height="210">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0b1a" />
+      <stop offset="100%" stop-color="#151029" />
+    </linearGradient>
+    <linearGradient id="area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#4c1d95" stop-opacity="0.04" />
+    </linearGradient>
+    <linearGradient id="strokeG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #c084fc; }
+    .sub { font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; font-size: 11px; fill: #a78bfa; }
+    .row { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #e9d5ff; }
+    .axis { font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; font-size: 10px; fill: #8b7bb5; }
+    .pulse { animation: ping 2.2s ease-out infinite; transform-origin: 810.0px 167.2px; }
+    @keyframes ping { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(2.8); opacity: 0; } }
+  </style>
+  <rect width="880" height="210" rx="12" fill="url(#bg)" stroke="#3b2566" stroke-width="1" />
+  <text x="28" y="42" class="title">Jotharsh (Jotharsh D)</text>
+  <text x="810" y="38" text-anchor="end" class="sub">contributions in the last year</text>
+
+  <circle cx="34" cy="76" r="4" fill="#a78bfa" />
+  <text x="50" y="81" class="row">59 Contributions on GitHub</text>
+
+  <circle cx="34" cy="108" r="4" fill="#c084fc" />
+  <text x="50" y="113" class="row">18 Public Repos</text>
+
+  <circle cx="34" cy="140" r="4" fill="#8b5cf6" />
+  <text x="50" y="145" class="row">Joined GitHub 5 years ago</text>
+
+  <circle cx="34" cy="172" r="4" fill="#7c3aed" />
+  <text x="50" y="177" class="row">Bangalore</text>
+
+  <line x1="420" y1="172.0" x2="810" y2="172.0" stroke="#261947" stroke-width="1" /><text x="818" y="175.5" class="axis">0</text><line x1="420" y1="148.0" x2="810" y2="148.0" stroke="#261947" stroke-width="1" /><text x="818" y="151.5" class="axis">15</text><line x1="420" y1="124.0" x2="810" y2="124.0" stroke="#261947" stroke-width="1" /><text x="818" y="127.5" class="axis">30</text><line x1="420" y1="100.0" x2="810" y2="100.0" stroke="#261947" stroke-width="1" /><text x="818" y="103.5" class="axis">45</text><line x1="420" y1="76.0" x2="810" y2="76.0" stroke="#261947" stroke-width="1" /><text x="818" y="79.5" class="axis">60</text><line x1="420" y1="52.0" x2="810" y2="52.0" stroke="#261947" stroke-width="1" /><text x="818" y="55.5" class="axis">75</text>
+  <text x="420.0" y="190" text-anchor="middle" class="axis">26/01</text><text x="490.9" y="190" text-anchor="middle" class="axis">26/03</text><text x="561.8" y="190" text-anchor="middle" class="axis">26/05</text><text x="632.7" y="190" text-anchor="middle" class="axis">26/07</text><text x="703.6" y="190" text-anchor="middle" class="axis">26/09</text><text x="774.5" y="190" text-anchor="middle" class="axis">26/11</text>
+  <path d="M 420,172 L 420.0,172.0 L 455.5,172.0 L 490.9,172.0 L 526.4,172.0 L 561.8,172.0 L 597.3,172.0 L 632.7,172.0 L 668.2,172.0 L 703.6,172.0 L 739.1,90.4 L 774.5,164.0 L 810.0,167.2 L 810,172 Z" fill="url(#area)" />
+  <path d="M 420.0,172.0 L 455.5,172.0 L 490.9,172.0 L 526.4,172.0 L 561.8,172.0 L 597.3,172.0 L 632.7,172.0 L 668.2,172.0 L 703.6,172.0 L 739.1,90.4 L 774.5,164.0 L 810.0,167.2" fill="none" stroke="url(#strokeG)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle class="pulse" cx="810.0" cy="167.2" r="4.5" fill="#c084fc" />
+  <circle cx="810.0" cy="167.2" r="3.5" fill="#f5f3ff" />
+</svg>
